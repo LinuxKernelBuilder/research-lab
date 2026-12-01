@@ -9,3 +9,5 @@
 使用 Ubuntu 24.04。运行 `./test.sh` 执行与 PR 相同的验收。查看 Actions 工件 evidence 获取本次日志、摘要或原始测量结果。
 
 项目原创脚本采用 MIT 许可证。外部软件及被处理的文件保留其上游许可证。
+
+source-kit.sh 从固定 LFS 构建器取得 94 份源码和补丁，保留包内许可证，记录书籍、jhalfs、构建器提交和逐包 SHA-256。设置 LFS_REVISION 并给出新输出路径。EXPECTED_LOCK 可指向已审核的 SHA-256 清单；不一致时终止。
