@@ -13,6 +13,7 @@ jobs:
           tar -tf lfs-source.tar.zst | grep -E '/(LICENSE|COPYING)$' > licenses.txt
           test "$(wc -l < lfs-source.tar.zst.packages.sha256)" -eq 94
           sha256sum lfs-source.tar.zst > SHA256SUMS
+          cat lfs-source.tar.zst.packages.sha256
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: lfs-corresponding-source
